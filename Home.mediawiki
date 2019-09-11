@@ -1,0 +1,35 @@
+Welcome to the Learn-Python3 wiki!
+
+==Jupyter安装==
+
+[[Jupyter_安装]]
+
+=Python教学=
+
+==教学计划==
+{| class="wikitable"
+|-
+! 课次 !! 日期 !! 内容 !! 关键词/概述  !!  附注
+|-
+| 第0次 ||  || 准备 || 课程介绍，软件环境设置：git jupyter-notebook markdown   ||  样例代码
+|-
+| 第1次 ||  || 上午 ||  [Strings][Numbers][Lists][Dictionaries][Conditionals][For loops] ||  (exercise)  
+|-
+| 第2次 ||  || 上午 ||  [Functions] [Classes] [File IO] [Exceptions]  ||  (exercise) 
+|-
+| 第3次 ||  || 上午 ||  [Modules and packages][Project Structure][PyTest_1_2] [Debugging] ||  (exercise)
+|-
+| 第4次 ||  || 上午 ||  [testing1] [testing2] [Goodies of the Standard Library-1-2]||  (exercise) 
+|-
+| 第5次 ||  || 上午 ||  [idiomatic_dicts][idiomatic_loops]  ||   (exercise) 
+|-
+| 第6次 ||  || 上午 ||  [recap1_exercise1] [recap2_exercise]  ||   (exercise) 
+|-
+| 第7次 ||  || 上午 ||  [std_lib2] [pytest_fixtures] ||   [exercise] 
+|-
+| 第8次 ||  || 上午 ||  [best_practices] ||  conclusion
+|}
+
+==参考教程==
+
+#Learning Python 3, [https://github.com/jerry-git/learn-python3 Learning Python 3].
