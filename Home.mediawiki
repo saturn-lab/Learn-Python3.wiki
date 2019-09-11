@@ -1,4 +1,18 @@
 Welcome to the Learn-Python3 wiki!
+=Python语言=
+
+==Python安装==
+
+[[Python_安装]]
+
+==集成开发环境IDE==
+
+编辑器软件安装：
+
+*编辑开发环境
+ （1）Visual Studio Code/ Notepad++文件编辑器 / Sublime 文本编辑器；
+
+ （2）Git-bash安装程序；
 
 ==Jupyter安装==
 
